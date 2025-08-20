@@ -1,0 +1,23 @@
+/* تغيير خلفية الصفحة */
+body {
+    background-color: #f0e68c; /* يمكنك تغيير اللون */
+    text-align: center; /* لتوسيط النصوص */
+    font-family: Arial, sans-serif;
+}
+
+/* تنسيق العنوان */
+h1 {
+    color: blue;
+}
+
+/* تنسيق الفقرة */
+p {
+    color: gray;
+    font-size: 18px;
+}
+
+/* تنسيق الصورة */
+img {
+    width: 200px;
+    border: 2px solid black;
+}
